@@ -1,0 +1,62 @@
+/* #region Сброс */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    font-family: serif;
+    min-height: 3935px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+/* #endregion Сброс*/
+
+/* #region Общее */
+:root {
+    --font-family: "Roboto", sans-serif;
+}
+
+.container--common {
+    max-width: 1484px;
+    /* 1440+22+22=1484 */
+    padding: 10px 22px;
+    margin: 0 auto;
+}
+
+img {
+    /*  Адаптивное изображение */
+    max-width: 100%;
+    height: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/*.open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}*/
+
+/* #endregion Общее */
